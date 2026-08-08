@@ -1,0 +1,11 @@
+h1 {
+    display: flex;
+    color: rgb(69, 160, 160);
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    font-size: xx-large;
+    background-color: bisque;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+}
