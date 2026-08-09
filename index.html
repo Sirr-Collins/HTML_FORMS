@@ -4,26 +4,84 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="main-container">
-        <div class="div1"> 
-            <img src="./background_image/odin-lined.png" alt="Odin Logo" width="100">
-            <p>ODIN</p> 
-        </div>
-        <div class="div2">
-            <div>
-                <div>
-                    <h2>Let's Do This!</h2>
-                    <form action=" " method="POST">
+    <div class="page-container">
 
-                    </form>
+
+        <div class="left-side">
+            <div class="logo-container">
+                <div class="logo-icon">
+                    <img src="./background_image/odin-lined.png" alt="Odin Logo">
+                    <h1>ODIN</h1>
                 </div>
 
             </div>
-        
+            <div class="photo-credit">
+                Photo by <a href="#">Anon</a> on <a href="#">Unsplash</a>
+
+            </div>
+        </div>
+
+
+        <!-- Right side: contents and form -->
+        <div class="right-side">
+
+            <!-- Top header text -->
+            <div class="header-section">
+                <p>This is not a real online service! You know you need <br> something like this in your life to help you realize your <br> deepest dreams. <br> Sign up <em>now</em> to get started.</p>
+                <p>You <em>know</em> you want to.</p>
+            </div>
+
+
+            <!-- middle form section -->
+             <div class="form-section">
+                <h2>Let's do this!</h2>
+
+                <form action="#" method="post" id="signup-form">
+                    <div class="input-grid">
+
+                        <div class="input-group">
+                            <label for="firstname">FIRST NAME</label>
+                            <input type="text" id="firstname"  name="user-f-name" placeholder="Odin" required>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="lastname">LAST NAME</label>
+                            <input type="text" id="lastname" name="user-l-name" placeholder="Project" required>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="email">EMAIL</label>
+                            <input type="email" id="email" name="user-email" placeholder="odin@email.com" required>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="phone">PHONE NUMBER</label>
+                            <input type="tel" id="phone" name="user-phone-number" placeholder="08134124833">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="password">PASSWORD</label>
+                            <input type="password" id="password" name="user-passwd" minlength="8" required>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="confirm-password">CONFIRM PASSWORD</label>
+                            <input type="password" id="confirm-password" name="user-passwd-confirmed" minlength="8">
+                        </div>
+                    </div>
+                </form>
+             </div>
+
+             <!-- bottom action-section -->
+              <div class="action-section">
+                <button type="submit" form="signup-form">Create Account</button>
+                <p class="login-text">Already have an account? <a href="#">Log in</a></p>
+              </div>
         </div>
     </div>
+    
 </body>
 </html>
